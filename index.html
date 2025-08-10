@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>Birthday Check</title>
+<style>
+    body {
+        background-color: pink;
+        font-family: 'Comic Sans MS', cursive;
+        text-align: center;
+        padding-top: 50px;
+        color: white;
+    }
+    button {
+        background-color: white;
+        color: hotpink;
+        border: 2px solid hotpink;
+        padding: 10px 20px;
+        font-size: 18px;
+        margin: 10px;
+        cursor: pointer;
+        border-radius: 8px;
+    }
+    button:hover {
+        background-color: hotpink;
+        color: white;
+    }
+    img {
+        max-width: 300px;
+        border-radius: 10px;
+        margin-top: 20px;
+    }
+</style>
+</head>
+<body>
+
+<h1>🎉 Is it your birthday today? 🎉</h1>
+<button onclick="noBirthday()">No</button>
+<button onclick="yesBirthday()">Yes</button>
+
+<script>
+function noBirthday() {
+    if (confirm("Are you sure? 🎂")) {
+        if (confirm("Really really sure?? 🐱")) {
+            alert("Okay... but I still think you deserve cake!");
+            document.body.innerHTML += '<img src="https://placekitten.com/300/300">';
+        }
+    }
+}
+function yesBirthday() {
+    alert("YAY! 🥳 Sending you all the cake and confetti!");
+    document.body.innerHTML += '<img src="https://placekitten.com/400/400">';
+}
+</script>
+
+</body>
+</html>
